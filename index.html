@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>よみかえし - サポート | Yomikaeshi Support</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf8f4;
+    --fg: #2b2620;
+    --muted: #7a7268;
+    --accent: #a3552c;
+    --card: #ffffff;
+    --border: #e8e2d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1a17;
+      --fg: #ece7df;
+      --muted: #a39a8e;
+      --accent: #e09a6e;
+      --card: #26231f;
+      --border: #3a352e;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.8;
+  }
+  .container { max-width: 720px; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+  header { text-align: center; margin-bottom: 3rem; }
+  h1 { font-size: 2rem; letter-spacing: 0.05em; }
+  .subtitle { color: var(--muted); margin-top: 0.5rem; }
+  h2 {
+    font-size: 1.25rem;
+    margin: 2.5rem 0 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--accent);
+  }
+  h3 { font-size: 1rem; margin: 1.5rem 0 0.3rem; }
+  p, li { color: var(--fg); }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+    margin: 1rem 0;
+  }
+  a { color: var(--accent); }
+  ul { padding-left: 1.4rem; }
+  .lang-divider {
+    margin: 4rem 0 0;
+    border-top: 1px dashed var(--border);
+    padding-top: 2rem;
+  }
+  footer { margin-top: 4rem; text-align: center; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>よみかえし</h1>
+  <p class="subtitle">刺さった一文を撮るだけ。毎日届く読書メモ</p>
+</header>
+
+<h2>アプリについて</h2>
+<p>「よみかえし」は、本の心に残った一文をカメラで撮るだけで引用カードとして保存し、毎日お好きな時刻にランダムで1枚を通知でお届けする読書メモアプリです。文字認識も保存も、すべて端末内で完結します。</p>
+
+<h2>よくある質問</h2>
+
+<div class="card">
+  <h3>Q. 文字がうまく読み取れません</h3>
+  <p>ページ全体が明るく写るように撮影してください。影や手ブレがあると認識精度が下がります。読み取り結果はその場で編集できるほか、手入力でカードを作ることもできます。</p>
+</div>
+
+<div class="card">
+  <h3>Q. 通知が届きません</h3>
+  <p>iOSの「設定」→「通知」→「よみかえし」で通知が許可されているかご確認ください。アプリ内の「設定」から通知時刻の変更もできます。なお、通知はカードが1枚以上保存されている場合に届きます。</p>
+</div>
+
+<div class="card">
+  <h3>Q. ウィジェットの追加方法は？</h3>
+  <p>ホーム画面を長押しし、左上の「＋」からウィジェットの追加画面を開いて「よみかえし」を選んでください。「今日の1枚」がホーム画面に表示されます。</p>
+</div>
+
+<div class="card">
+  <h3>Q. データはどこに保存されますか？</h3>
+  <p>すべてお使いの端末内にのみ保存されます。サーバーは使用しておらず、外部への送信は一切ありません。詳しくは<a href="./privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+</div>
+
+<div class="card">
+  <h3>Q. 機種変更時にデータは引き継げますか？</h3>
+  <p>データは端末内にのみ保存されるため、iPhoneのバックアップ（iCloudバックアップまたはパソコン経由）から復元することで引き継げます。アプリ単体でのエクスポート機能は現在ありません。</p>
+</div>
+
+<h2>お問い合わせ</h2>
+<p>ご質問・不具合のご報告は、下記のメールアドレスまでご連絡ください。内容によってはお返事に日数をいただく場合があります。</p>
+<p><a href="mailto:yuya.sato1986@gmail.com">yuya.sato1986@gmail.com</a></p>
+
+<h2>リンク</h2>
+<ul>
+  <li><a href="./privacy.html">プライバシーポリシー / Privacy Policy</a></li>
+</ul>
+
+<div class="lang-divider" lang="en">
+<h2>Support (English)</h2>
+<p>Yomikaeshi is a reading-notes app: snap a photo of a book page, and the line that struck you is saved as a quote card. One random card comes back to you daily at a time you choose. Everything runs on your device.</p>
+
+<h3>Contact</h3>
+<p>For questions or bug reports, please email <a href="mailto:yuya.sato1986@gmail.com">yuya.sato1986@gmail.com</a>. Replies may take a few days.</p>
+
+<h3>FAQ</h3>
+<ul>
+  <li><strong>Text recognition fails:</strong> Make sure the page is well-lit and in focus. You can always edit the result or enter text manually.</li>
+  <li><strong>No notifications:</strong> Check Settings → Notifications → Yomikaeshi on your iPhone. You need at least one saved card to receive notifications.</li>
+  <li><strong>Where is my data?</strong> Everything is stored only on your device. No servers, no data collection. See our <a href="./privacy.html">Privacy Policy</a>.</li>
+</ul>
+</div>
+
+<footer>
+  <p>© 2026 Yuya Sato</p>
+</footer>
+
+</div>
+</body>
+</html>
