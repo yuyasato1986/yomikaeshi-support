@@ -1,119 +1,120 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>よみかえし - プライバシーポリシー | Yomikaeshi Privacy Policy</title>
-<style>
-  :root {
-    color-scheme: light dark;
-    --bg: #faf8f4;
-    --fg: #2b2620;
-    --muted: #7a7268;
-    --accent: #a3552c;
-    --border: #e8e2d8;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #1c1a17;
-      --fg: #ece7df;
-      --muted: #a39a8e;
-      --accent: #e09a6e;
-      --border: #3a352e;
-    }
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
-    background: var(--bg);
-    color: var(--fg);
-    line-height: 1.8;
-  }
-  .container { max-width: 720px; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
-  h1 { font-size: 1.6rem; margin-bottom: 0.3rem; }
-  h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
-  p { margin-bottom: 0.8rem; }
-  a { color: var(--accent); }
-  .muted { color: var(--muted); font-size: 0.9rem; }
-  .lang-divider {
-    margin: 4rem 0 0;
-    border-top: 1px dashed var(--border);
-    padding-top: 2rem;
-  }
-  .back { display: inline-block; margin-bottom: 2rem; }
-  footer { margin-top: 4rem; text-align: center; color: var(--muted); font-size: 0.85rem; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー｜よみかえし</title>
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="en" href="privacy-en.html">
+<link rel="alternate" hreflang="ja" href="privacy.html">
 </head>
 <body>
-<div class="container">
+<main>
 
-<a class="back" href="./index.html">← サポートトップへ戻る</a>
+<nav class="langs">
+  <a href="index.html">よみかえし</a>
+  <a href="privacy-en.html">English</a>
+</nav>
 
 <h1>プライバシーポリシー</h1>
-<p class="muted">「よみかえし」（Yomikaeshi）</p>
+<p class="dates">制定日：2026年7月13日／最終改定日：2026年12月25日</p>
 
-<h2>1. 基本方針</h2>
-<p>「よみかえし」（以下「本アプリ」といいます）は、ユーザーのプライバシーを尊重します。本アプリはサーバーを使用せず、すべての機能を端末内（オンデバイス）で完結させており、ユーザーの個人情報や利用データを外部に送信・収集することはありません。</p>
+<h2>1. はじめに</h2>
+<p>本プライバシーポリシーは、佐藤祐也（以下「当方」といいます）が提供するiPhone用アプリ「よみかえし」（以下「本アプリ」といいます）における情報の取り扱いを説明するものです。</p>
+<div class="lead">
+<p>本アプリには、当方が運営するサーバーがありません。保存したカードも、撮影した写真も、当方には送信されません。以下では、どの情報が端末内にとどまるのか、どの場面でAppleのサービスが関わるのかを、機能ごとに説明します。</p>
+</div>
 
-<h2>2. カメラの利用について</h2>
-<p>本アプリは、書籍のページを撮影して文字を読み取る（OCR）ために端末のカメラを使用します。撮影した画像は文字認識の処理にのみ使用され、画像データとして保存されることはありません。</p>
+<h2>2. 当方が取得する情報</h2>
+<p>当方は、本アプリを通じて、ユーザーの個人情報や利用状況を取得していません。具体的には、次の情報をいずれも取得しません。</p>
+<ul>
+  <li>氏名、メールアドレス、電話番号、住所（9項のお問い合わせをいただいた場合を除きます）</li>
+  <li>アカウント情報（本アプリには会員登録やログインの機能がありません）</li>
+  <li>端末の識別子、広告ID、IPアドレス</li>
+  <li>位置情報、連絡先、カレンダー、健康情報、音声</li>
+  <li>保存したカードの文章、一言メモ、本のタイトル</li>
+  <li>撮影した写真、写真ライブラリの画像</li>
+  <li>アプリの操作ログ、検索履歴、利用状況</li>
+</ul>
+<p>当方が管理するサーバーは存在せず、本アプリからこれらの情報が送信される仕組み自体がありません。</p>
 
-<h2>3. 保存するデータについて</h2>
-<p>本アプリで読み取った引用テキストや書籍情報は、すべてユーザーの端末内にのみ保存されます。これらのデータは、ホーム画面ウィジェット（「今日の1枚」）への表示のため、Appとウィジェット間でApp Group機能を通じて端末内で共有されますが、外部のサーバーやユーザー以外の第三者に送信されることはありません。</p>
+<h2>3. 端末内に保存される情報</h2>
+<p>本アプリは、次の情報を端末内に保存します。いずれも端末の外へは送信されません。</p>
+<ul>
+  <li><strong>カードの内容</strong>：引用テキスト、一言メモ、本のタイトル、保存日時</li>
+  <li><strong>アプリの設定</strong>：通知のオン／オフ、通知時刻、初回案内を終えたかどうか、表示言語、購入済みかどうかの記録、レビュー依頼を表示したバージョン</li>
+  <li><strong>ウィジェットと通知のための表示用データ</strong>：「今日の1枚」として選ばれたカードと、今後の通知に使うカードの一覧（最大60日分）</li>
+</ul>
+<p>このうち、ウィジェットと通知のための表示用データは、アプリとウィジェットの両方から読めるようにするため、iOSのApp Group（group.com.yuyasato.Yomikaeshi）という端末内の共有領域に保存されます。App Groupは、同じ開発者の同じアプリとその拡張機能だけがアクセスできる領域であり、他のアプリや外部から読み取られることはありません。</p>
 
-<h2>4. 通知について</h2>
-<p>本アプリは、毎日ランダムに選んだ引用テキストをお知らせするために、端末の通知機能を使用します。通知の内容は端末内で生成され、外部に送信されることはありません。</p>
+<h2>4. カメラと写真ライブラリの利用</h2>
+<p><strong>カメラ：</strong>本のページを撮影して文字を読み取るために、端末のカメラを使用します。撮影した画像は、端末内の文字認識処理にだけ使われ、その場で破棄されます。本アプリは画像を保存せず、写真ライブラリにも保存せず、外部にも送信しません。カメラの利用にはiOSの許可が必要で、初めてカメラを開くときに確認画面が表示されます。許可しなかった場合でも、写真ライブラリの画像を使うか、手入力でカードを作ることができます。</p>
+<p><strong>写真ライブラリ：</strong>「ライブラリから選ぶ」を押すと、iOS標準の写真選択画面が表示されます。この画面はアプリの外側で動くため、写真ライブラリへのアクセス許可は不要で、本アプリがライブラリ全体を見ることはできません。本アプリが受け取るのは、ユーザーが選んだ1枚の画像だけです。その画像も文字認識にだけ使われ、保存されません。</p>
+<p><strong>文字認識（OCR）：</strong>文字認識には、iOSに組み込まれたAppleの機能（VisionKitおよびVision）を使用します。処理は端末内で完結し、画像や認識結果が外部の文字認識サービスやAIサービスへ送信されることはありません。</p>
 
-<h2>5. 第三者への提供</h2>
-<p>本アプリは、ユーザーの同意なく、個人情報や本アプリ内のデータを第三者に提供することはありません。</p>
+<h2>5. 通知</h2>
+<p>毎日1枚のカードをお知らせするために、iOSの通知機能を使用します。本アプリの通知は、端末内にあらかじめ予約される「ローカル通知」です。通知の文面（カードの文章と本のタイトル）は端末内で作られ、Appleのプッシュ通知サーバーを含め、外部を経由しません。当方はプッシュ通知トークンを取得しておらず、通知を送ることも、通知が開かれたかどうかを知ることもできません。</p>
+<p>通知は、設定画面の「毎日の通知」でいつでもオフにできます。iOSの「設定」アプリからも停止できます。</p>
 
-<h2>6. データの削除について</h2>
-<p>本アプリ内のデータを削除したい場合は、アプリ内の削除機能をご利用いただくか、本アプリをアンインストールしてください。アンインストールにより、端末内に保存されたすべてのデータが削除されます。</p>
+<h2>6. 共有機能</h2>
+<p>カードの詳細画面の共有ボタンを押すと、iOS標準の共有画面が開き、カードの文章と本のタイトルを他のアプリへ渡すことができます。渡す先はユーザーが選びます。当方は、共有した内容も、共有先も知ることはできません。渡した先での取り扱いは、その送信先のサービスやアプリのプライバシーポリシーに従います。</p>
 
-<h2>7. 本ポリシーの変更</h2>
-<p>当方は、必要と判断した場合には、ユーザーへの事前の通知なく本ポリシーを変更できるものとします。変更後のポリシーは、本アプリ内に表示した時点から効力を生じます。</p>
+<h2>7. Appleが取り扱う情報</h2>
+<p>本アプリの一部の機能はAppleのサービスを利用しており、その範囲でAppleが情報を取り扱います。これらは当方のサーバーではなくAppleが処理するものであり、当方が個人を特定できる情報を受け取ることはありません。</p>
+<ul>
+  <li><strong>アプリ内課金</strong>：購入・支払い・返金の手続きはAppleが行います。本アプリはAppleのサービス（StoreKit）に対して「この商品を購入済みかどうか」を問い合わせ、その結果だけを受け取ります。クレジットカード番号などの決済情報はAppleが取り扱うものであり、当方には渡されません。</li>
+  <li><strong>購入の復元</strong>：「購入を復元」を押すと、Apple Accountの購入履歴がAppleのサーバーに照会されます。</li>
+  <li><strong>レビュー依頼</strong>：カードがたまった時点で、Appleの機能を使って星の評価を求める画面を表示することがあります（同じバージョンにつき1回まで。表示回数の上限はiOSが管理します）。この画面はAppleが提供するもので、当方は誰がどう評価したかを知ることはできません。</li>
+  <li><strong>App Storeへのリンク</strong>：設定画面の「App Storeでレビューを書く」を押すと、App Storeが開きます。</li>
+  <li><strong>App解析とクラッシュレポート</strong>：iOSの「設定」→「プライバシーとセキュリティ」→「解析と改善」で「iPhoneの解析を共有」および「Appデベロッパと共有」をオンにしている場合、アプリの動作状況やクラッシュの記録がAppleへ送られ、当方はApp Store Connect上で、個人を特定できない集計された統計として閲覧できることがあります。これはiOS全体の仕組みであり、iOSの設定からいつでもオフにできます。</li>
+</ul>
+<p>Appleによる情報の取り扱いについては、<a href="https://www.apple.com/legal/privacy/">Appleのプライバシーポリシー</a>をご確認ください。</p>
 
-<h2>8. お問い合わせ</h2>
-<p>本ポリシーに関するご質問は、以下の窓口までご連絡ください。</p>
+<h2>8. 解析ツール・広告・トラッキングについて</h2>
+<p>本アプリには、アクセス解析ツール、広告配信サービス、クラッシュレポート収集サービス、その他の第三者のソフトウェア開発キット（SDK）が一切組み込まれていません。広告は表示せず、ユーザーの行動を追跡（トラッキング）することもありません。広告IDを取得しないため、iOSの「アプリからのトラッキング要求」の許可を求めることもありません。</p>
+
+<h2>9. お問い合わせでいただく情報</h2>
+<p>メールでお問い合わせいただいた場合、当方はメールアドレスとお問い合わせの内容を受け取ります。</p>
+<ul>
+  <li><strong>利用目的</strong>：お問い合わせへの返信と、ご報告いただいた不具合の調査・修正のためにのみ使用します。</li>
+  <li><strong>第三者への提供</strong>：法令に基づく場合を除き、第三者へ提供しません。</li>
+  <li><strong>保存期間</strong>：やり取りが終わり、保管の必要がなくなった時点で削除します。削除をご希望の場合は、その旨をご連絡ください。</li>
+  <li><strong>任意性</strong>：お問い合わせは任意です。お問い合わせをいただかない限り、当方がユーザーの連絡先を知ることはありません。</li>
+</ul>
+
+<h2>10. 保存期間と、削除・変更の方法</h2>
+<ul>
+  <li><strong>カードの削除</strong>：一覧のカードを左にスワイプするか、カードの詳細画面のメニューから削除できます。削除したカードは端末内から消えます。</li>
+  <li><strong>すべてのデータの削除</strong>：本アプリをiPhoneから削除（アンインストール）すると、保存されたカード、設定、ウィジェット用の共有データを含め、本アプリが端末内に保存したデータはすべて削除されます。当方の側に控えは残りません（そもそも当方は受け取っていません）。</li>
+  <li><strong>保存期間</strong>：カードと設定は、ユーザーが削除するか本アプリを削除するまで端末内に保存されます。ウィジェットと通知のための表示用データは、60日分を上限として自動的に上書きされます。</li>
+  <li><strong>通知の停止</strong>：設定画面の「毎日の通知」をオフにするか、iOSの「設定」アプリから停止できます。</li>
+  <li><strong>カメラの許可の取り消し</strong>：iOSの「設定」→「よみかえし」からいつでも取り消せます。</li>
+  <li><strong>購入の取り消し</strong>：返金の手続きはAppleが行うものであり、当方では行えません。</li>
+</ul>
+
+<h2>11. 安全管理措置</h2>
+<p>本アプリのデータは、iOSのサンドボックス（アプリごとに隔離された保存領域）に保存され、他のアプリから読み取ることはできません。端末にパスコードを設定している場合、iOS標準のデータ保護によって暗号化されます。加えて、本アプリは情報を外部へ送信しないため、通信経路上での漏えいや、当方のサーバーからの流出は発生しません。</p>
+<p>一方で、端末そのものを第三者に操作された場合や、ウィジェットが表示された画面を見られた場合には、保存内容が第三者の目に触れることがあります。端末のパスコード設定など、端末側の管理をお願いします。なお、完全な安全性を保証することはできません。</p>
+
+<h2>12. 未成年の方の利用</h2>
+<p>本アプリは、特定の年齢層を対象としたものではなく、児童向けアプリ（Kids Category）としても提供していません。当方は、年齢を問わず、ユーザーから個人情報を取得していません。</p>
+<p>アプリ内課金はApple Accountを通じて行われます。未成年の方がご利用になる場合は、保護者の方の管理のもとでご利用ください。iOSの「スクリーンタイム」やAppleの「ファミリー共有（承認と購入のリクエスト）」により、購入に保護者の承認を必要とする設定ができます。</p>
+
+<h2>13. 日本以外にお住まいの方へ</h2>
+<p>本アプリは、App Storeを通じて日本国外でも配信されています。EU一般データ保護規則（GDPR）、英国のデータ保護法、米国各州のプライバシー法などが適用される可能性がありますが、当方は本アプリを通じて個人データを取得・保存しておらず、当方への個人データの国外移転も発生しません。そのため、当方に対する開示・訂正・消去・データポータビリティ等の請求の対象となる個人データは、原則として存在しません。</p>
+<p>お問い合わせをいただいた場合のメールアドレスと本文については、9項のとおり取り扱い、削除のご依頼にも対応します。</p>
+<p>アプリ内課金や解析情報など、Appleが取り扱う情報については、<a href="https://www.apple.com/legal/privacy/">Appleのプライバシーポリシー</a>をご確認ください。</p>
+
+<h2>14. 本ポリシーの変更</h2>
+<p>当方は、本ポリシーを変更することがあります。重要な変更を行う場合は、アプリ内の表示または本ポリシーの公開ページにて、変更の内容と効力発生日をお知らせします。</p>
+
+<h2>15. お問い合わせ</h2>
+<p>本ポリシーおよび本アプリにおける情報の取り扱いに関するご質問、データの削除のご依頼は、以下の窓口までご連絡ください。</p>
 <p><a href="mailto:yuya.sato1986@gmail.com">yuya.sato1986@gmail.com</a></p>
 
-<p class="muted">制定日：2026年7月13日</p>
+<p class="provider">提供者：佐藤祐也<br>
+関連ページ：<a href="terms.html">利用規約</a></p>
 
-<div class="lang-divider" lang="en">
-<h1>Privacy Policy (English)</h1>
-<p class="muted">Yomikaeshi</p>
-
-<h2>1. Our Policy</h2>
-<p>Yomikaeshi ("the App") respects your privacy. The App uses no servers — every feature runs entirely on your device. We never transmit or collect your personal information or usage data.</p>
-
-<h2>2. Camera Use</h2>
-<p>The App uses your device's camera to photograph book pages and recognize their text (OCR). Photos are used only for text recognition and are never saved as image data.</p>
-
-<h2>3. Data Storage</h2>
-<p>Quote texts and book information are stored only on your device. This data is shared between the App and its Home Screen widget ("today's card") via the App Group mechanism, entirely within your device. It is never sent to external servers or third parties.</p>
-
-<h2>4. Notifications</h2>
-<p>The App uses local notifications to deliver one randomly selected quote each day. Notification content is generated on your device and never transmitted externally.</p>
-
-<h2>5. Third Parties</h2>
-<p>The App never provides your personal information or in-app data to third parties without your consent.</p>
-
-<h2>6. Deleting Your Data</h2>
-<p>To delete your data, use the in-app delete features or uninstall the App. Uninstalling removes all data stored on your device.</p>
-
-<h2>7. Changes to This Policy</h2>
-<p>We may revise this policy without prior notice when we deem it necessary. The revised policy takes effect once displayed in the App.</p>
-
-<h2>8. Contact</h2>
-<p>For questions about this policy, contact <a href="mailto:yuya.sato1986@gmail.com">yuya.sato1986@gmail.com</a>.</p>
-
-<p class="muted">Effective date: July 13, 2026</p>
-</div>
-
-<footer>
-  <p>© 2026 Yuya Sato</p>
-</footer>
-
-</div>
+</main>
 </body>
 </html>
